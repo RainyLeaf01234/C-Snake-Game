@@ -74,7 +74,8 @@ void print_map(){
 }
 
 void food_produce(){
-    amount=rand()%(edge*edge-1)==0?(edge*edge-1):(rand()%(edge*edge-1));
+    int radom=rand()%(edge*edge-1);
+    amount=(radom==0?(edge*edge-1):radom);
     for(int i=0;i<amount;i++){
         int row,col;
         do{
